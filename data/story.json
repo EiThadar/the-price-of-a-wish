@@ -1,0 +1,913 @@
+{
+  "title": "The Price of a Wish",
+  "ingredients": {
+    "moonpetal": {
+      "name": "Moonpetal",
+      "benefit": "Settles fear",
+      "cost": "Softens strong feelings",
+      "chapter": 1,
+      "color": "#b4a0d1",
+      "symbol": "flower"
+    },
+    "sunstone": {
+      "name": "Sunstone",
+      "benefit": "Gives courage",
+      "cost": "Weakens restraint",
+      "chapter": 1,
+      "color": "#e7bc70",
+      "symbol": "crystal"
+    },
+    "whisperleaf": {
+      "name": "Whisperleaf",
+      "benefit": "Clears the mind",
+      "cost": "Makes truths hard to hide",
+      "chapter": 1,
+      "color": "#9ead87",
+      "symbol": "leaf"
+    },
+    "silvermoss": {
+      "name": "Silvermoss",
+      "benefit": "Brings memories close",
+      "cost": "Brings their grief too",
+      "chapter": 1,
+      "color": "#b6c6ca",
+      "symbol": "moss"
+    },
+    "emberseed": {
+      "name": "Emberseed",
+      "benefit": "Restores energy",
+      "cost": "Borrows tomorrow’s rest",
+      "chapter": 2,
+      "color": "#d68c72",
+      "symbol": "seed"
+    },
+    "tideglass": {
+      "name": "Tideglass",
+      "benefit": "Deepens empathy",
+      "cost": "Other feelings weigh on you",
+      "chapter": 2,
+      "color": "#88bdbf",
+      "symbol": "drop"
+    }
+  },
+  "recipes": [
+    {
+      "id": "bravecup",
+      "name": "A Cup of Courage",
+      "ingredients": [
+        "moonpetal",
+        "sunstone"
+      ],
+      "description": "A gentle courage, with the edges of feeling softened."
+    },
+    {
+      "id": "truthfire",
+      "name": "Truthfire Tonic",
+      "ingredients": [
+        "sunstone",
+        "whisperleaf"
+      ],
+      "description": "Courage to speak; little patience for what should remain private."
+    },
+    {
+      "id": "quietmemory",
+      "name": "Quiet Memory Charm",
+      "ingredients": [
+        "moonpetal",
+        "silvermoss"
+      ],
+      "description": "Grief grows quieter, but the warmth beside it may fade too."
+    },
+    {
+      "id": "remembering",
+      "name": "Remembering Tea",
+      "ingredients": [
+        "whisperleaf",
+        "silvermoss"
+      ],
+      "description": "A clear memory that does not hide its sorrow."
+    },
+    {
+      "id": "brightpast",
+      "name": "The Bright Past",
+      "ingredients": [
+        "sunstone",
+        "silvermoss"
+      ],
+      "description": "The courage to face yesterday, or to live inside it."
+    },
+    {
+      "id": "stillwater",
+      "name": "Stillwater Draught",
+      "ingredients": [
+        "moonpetal",
+        "whisperleaf"
+      ],
+      "description": "A clear, quiet mind; strong feelings become distant."
+    },
+    {
+      "id": "sharedflame",
+      "name": "A Shared Flame",
+      "ingredients": [
+        "emberseed",
+        "tideglass"
+      ],
+      "description": "The strength to carry others, at the cost of your own rest."
+    },
+    {
+      "id": "openletter",
+      "name": "Open Letter Elixir",
+      "ingredients": [
+        "whisperleaf",
+        "tideglass"
+      ],
+      "description": "Understanding and honesty, without the shelter of secrecy."
+    },
+    {
+      "id": "harbor",
+      "name": "Harbour in a Bottle",
+      "ingredients": [
+        "moonpetal",
+        "tideglass"
+      ],
+      "description": "Room for another’s feelings; your own needs may go unheard."
+    },
+    {
+      "id": "wildspark",
+      "name": "Wildspark Cordial",
+      "ingredients": [
+        "sunstone",
+        "emberseed"
+      ],
+      "description": "Brilliance and daring that burn through restraint and rest."
+    },
+    {
+      "id": "thread",
+      "name": "The Silver Thread",
+      "ingredients": [
+        "silvermoss",
+        "tideglass"
+      ],
+      "description": "A memory shared is a burden shared, but never a burden erased."
+    },
+    {
+      "id": "nightlight",
+      "name": "Nightlight Syrup",
+      "ingredients": [
+        "moonpetal",
+        "emberseed"
+      ],
+      "description": "Calm energy that can conceal a weariness still waiting beneath."
+    },
+    {
+      "id": "keenhour",
+      "name": "The Keen Hour",
+      "ingredients": [
+        "whisperleaf",
+        "emberseed"
+      ],
+      "description": "A sharply focused hour followed by a debt of sleep."
+    },
+    {
+      "id": "unspooling",
+      "name": "Unspooling Hours",
+      "ingredients": [
+        "silvermoss",
+        "emberseed"
+      ],
+      "description": "Every detail of the past returns, and may refuse to let you rest."
+    },
+    {
+      "id": "hearth",
+      "name": "Hearthlight",
+      "ingredients": [
+        "sunstone",
+        "tideglass"
+      ],
+      "description": "Courage to care, with the temptation to give too much of yourself."
+    }
+  ],
+  "chapters": [
+    {
+      "title": "Small Mercies",
+      "roman": "I",
+      "letter": "The shop was left to you with six jars, a stubborn lock, and a ledger in your aunt Liora’s handwriting.\n\nOn its first page she wrote: Every ingredient offers a gift. Every gift asks for something. Before you brew, learn what your customer cannot afford to lose.\n\nTonight, the rain brings your first three visitors."
+    },
+    {
+      "title": "The Cost of Kindness",
+      "roman": "II",
+      "letter": "A parcel arrives from the coast: Emberseed and Tideglass, the last ingredients in Liora’s cabinet. Beneath them is a note.\n\nPeople will return. Do not mistake a quieter voice for a healed wound. A kind intention is the beginning of responsibility, not its end.\n\nOutside, three familiar footsteps approach."
+    },
+    {
+      "title": "What We Choose to Keep",
+      "roman": "III",
+      "letter": "The ledger is almost full. Its final page is blank except for one sentence.\n\nA shopkeeper can offer a different feeling. A person must still be allowed a different choice.\n\nThe people who first arrived as wishes now return with decisions of their own."
+    }
+  ],
+  "visits": [
+    {
+      "chapter": 1,
+      "customer": "mira",
+      "title": "The First Note",
+      "flag": "mira_1",
+      "intro": "The bell trembles. A singer holds a song sheet so tightly that the paper has gone soft.\n\n“I am Mira. Tomorrow I sing at the Lantern Hall. I know every word until someone looks at me. Then there is nothing. Can you make me brave?”",
+      "questions": [
+        {
+          "ask": "“What are you afraid they will hear?”",
+          "answer": "“A girl who has no business being there.” She looks down. “The song is mine. That almost makes it worse.”"
+        },
+        {
+          "ask": "“Would you want to lose the fear entirely?”",
+          "answer": "“I thought I did. But my mother says nervousness means something matters. Perhaps I only need enough courage to begin.”"
+        }
+      ],
+      "outcomes": {
+        "bravecup": {
+          "title": "The first note belongs to her",
+          "text": "Mira’s hands still shake when she reaches the stage. She takes a breath and sings anyway. The potion quiets some of the sharpness in her voice, but the melody is hers. On your counter, she leaves a ticket with one careful word: Begin.",
+          "flag": "gentle",
+          "score": 4,
+          "trust": 2,
+          "harm": 0,
+          "coins": 4
+        },
+        "truthfire": {
+          "title": "Applause and an open wound",
+          "text": "Mira sings brilliantly. Afterwards, the same fearless voice tells her accompanist every resentment she has hidden for years. The hall applauds; her oldest friend walks home alone. You have given her courage without giving her restraint.",
+          "flag": "fire",
+          "score": 3,
+          "trust": 0,
+          "harm": 1,
+          "coins": 4
+        },
+        "stillwater": {
+          "title": "A beautiful distance",
+          "text": "She remembers every note and feels almost nothing. The performance is flawless, but Mira writes that her own song seemed to belong to a stranger. Being unafraid was not the same as feeling alive.",
+          "flag": "quiet",
+          "score": 3,
+          "trust": 0,
+          "harm": 1,
+          "coins": 4
+        },
+        "advice": {
+          "title": "A little room to choose",
+          "text": "You offer to hear the first verse. She sings badly, then again, a little better. There is no miraculous performance the next day, but she manages the first note herself. “May I come back and practise?” she asks.",
+          "flag": "choice",
+          "score": 3,
+          "trust": 1,
+          "harm": 0,
+          "coins": 2
+        }
+      },
+      "returns": [],
+      "hint": "She wants courage to begin, not the disappearance of every feeling.",
+      "fallback": {
+        "title": "A wish left partly unanswered",
+        "text": "The item works exactly as its ingredients promise. But its gifts do not quite answer this request. Your customer leaves with a changed feeling and an unsolved problem. You write the mismatch in the ledger, so that next time you can ask a better question.",
+        "flag": "mismatch",
+        "score": 1,
+        "trust": 0,
+        "harm": 0,
+        "coins": 2
+      }
+    },
+    {
+      "chapter": 1,
+      "customer": "elias",
+      "title": "Hours Without Her",
+      "flag": "elias_1",
+      "intro": "The clockmaker enters after closing, carrying a watch that has stopped at 6:12.\n\n“My wife wound this every morning,” Elias says. “Since she died, I cannot bear its silence. Your aunt sold charms for forgetting. I would like one.”",
+      "questions": [
+        {
+          "ask": "“What would you most like to forget?”",
+          "answer": "“The hospital corridor.” After a long pause: “Not her laugh. Not the way she stole the blankets. Can your charm tell those things apart?”"
+        },
+        {
+          "ask": "“Why keep the watch?”",
+          "answer": "“She said we should repair it together. I keep thinking that if I put it down, I am breaking a promise.”"
+        }
+      ],
+      "outcomes": {
+        "quietmemory": {
+          "title": "An easier silence",
+          "text": "The hospital corridor fades. So does the exact sound of her laugh. Elias sleeps, then wakes unable to remember why the stopped watch matters so much. Relief has made a room inside him, but something irreplaceable used to live there.",
+          "flag": "erase",
+          "score": 3,
+          "trust": 0,
+          "harm": 1,
+          "coins": 4
+        },
+        "remembering": {
+          "title": "The watch is wound",
+          "text": "He remembers the corridor clearly, and weeps. He also remembers the blankets and her impossible laugh. By morning, he can open the watch case. He does not repair it yet. He is able to begin.",
+          "flag": "remember",
+          "score": 4,
+          "trust": 2,
+          "harm": 0,
+          "coins": 4
+        },
+        "brightpast": {
+          "title": "Yesterday burns bright",
+          "text": "For one dazzling night Elias feels that the workshop belongs to both of them again. He works until dawn, speaking to an empty chair. Courage has carried him into memory, but has not shown him the way home.",
+          "flag": "cling",
+          "score": 2,
+          "trust": 0,
+          "harm": 1,
+          "coins": 4
+        },
+        "advice": {
+          "title": "A little room to choose",
+          "text": "You ask him to tell you about the stolen blankets. He laughs once and apologises for laughing. You say there is nothing to apologise for. He leaves the watch on your counter only while he drinks a cup of ordinary tea.",
+          "flag": "choice",
+          "score": 3,
+          "trust": 1,
+          "harm": 0,
+          "coins": 2
+        }
+      },
+      "returns": [],
+      "hint": "He asks to forget pain, but wants to keep the person attached to it.",
+      "fallback": {
+        "title": "A wish left partly unanswered",
+        "text": "The item works exactly as its ingredients promise. But its gifts do not quite answer this request. Your customer leaves with a changed feeling and an unsolved problem. You write the mismatch in the ledger, so that next time you can ask a better question.",
+        "flag": "mismatch",
+        "score": 1,
+        "trust": 0,
+        "harm": 0,
+        "coins": 2
+      }
+    },
+    {
+      "chapter": 1,
+      "customer": "sable",
+      "title": "Letters After Midnight",
+      "flag": "sable_1",
+      "intro": "A courier sets a rain-soaked satchel on the counter.\n\n“I deliver letters no one wants to open. Last wishes. Evictions. News from the coast. I cannot carry every stranger home inside my head. Give me something that makes the job easier.”",
+      "questions": [
+        {
+          "ask": "“Easier to carry, or easier not to notice?”",
+          "answer": "Sable studies you. “I used to knock twice when a house was quiet. Yesterday I left a letter under the door because I could not face another crying person.”"
+        },
+        {
+          "ask": "“Who listens when you get home?”",
+          "answer": "“No one. I have become very good at arriving after everyone is asleep.”"
+        }
+      ],
+      "outcomes": {
+        "stillwater": {
+          "title": "The weight disappears",
+          "text": "The route becomes easier. Sable leaves every letter exactly where the rules say to leave it. She no longer hears the small sounds behind the doors. The work is lighter because the people have become far away.",
+          "flag": "distance",
+          "score": 3,
+          "trust": 0,
+          "harm": 1,
+          "coins": 4
+        },
+        "truthfire": {
+          "title": "A truth in the sorting room",
+          "text": "Sable tells her supervisor what the work is doing to the couriers. She is right, but she names a grieving family in front of everyone. A necessary truth has travelled with somebody else’s secret.",
+          "flag": "truth",
+          "score": 3,
+          "trust": 0,
+          "harm": 1,
+          "coins": 4
+        },
+        "remembering": {
+          "title": "A name beside an address",
+          "text": "The tea makes the route vivid: a child’s red scarf, a neighbour’s kindness, a door that needs a second knock. Sable remembers why she began. It still hurts. She starts writing names beside the addresses.",
+          "flag": "notice",
+          "score": 4,
+          "trust": 2,
+          "harm": 0,
+          "coins": 4
+        },
+        "advice": {
+          "title": "A little room to choose",
+          "text": "You listen until the rain stops. Together you write down one boundary: after the last delivery, Sable may go home. Compassion does not require being on duty forever. She folds the note into her own pocket.",
+          "flag": "choice",
+          "score": 3,
+          "trust": 1,
+          "harm": 0,
+          "coins": 2
+        }
+      },
+      "returns": [],
+      "hint": "She needs limits and support, not necessarily a heart that feels less.",
+      "fallback": {
+        "title": "A wish left partly unanswered",
+        "text": "The item works exactly as its ingredients promise. But its gifts do not quite answer this request. Your customer leaves with a changed feeling and an unsolved problem. You write the mismatch in the ledger, so that next time you can ask a better question.",
+        "flag": "mismatch",
+        "score": 1,
+        "trust": 0,
+        "harm": 0,
+        "coins": 2
+      }
+    },
+    {
+      "chapter": 2,
+      "customer": "mira",
+      "title": "What the Audience Heard",
+      "flag": "mira_2",
+      "intro": "“There is another concert,” Mira says. “And there is a person I need to speak to before it. I keep trying to make one perfect sentence fix everything.”",
+      "questions": [
+        {
+          "ask": "“What do you owe them?”",
+          "answer": "“An apology without a defence hidden inside it.”"
+        },
+        {
+          "ask": "“What if they are not ready?”",
+          "answer": "“Then I suppose I have to let the sentence end without deciding their answer.”"
+        }
+      ],
+      "outcomes": {
+        "harbor": {
+          "title": "She listens between the words",
+          "text": "Mira offers an apology, then makes room for the hurt she cannot immediately repair. For once, she does not turn the silence into another song. It is a beginning, and it asks her to keep noticing her own needs too.",
+          "flag": "care",
+          "score": 4,
+          "trust": 2,
+          "harm": 0,
+          "coins": 4
+        },
+        "openletter": {
+          "title": "The truth without a performance",
+          "text": "Mira speaks clearly about what she did and what frightened her. Her friend answers with an uncomfortable truth of their own. They do not reconcile in a single evening, but both agree to meet again.",
+          "flag": "confession",
+          "score": 4,
+          "trust": 2,
+          "harm": 0,
+          "coins": 4
+        },
+        "wildspark": {
+          "title": "A brighter distraction",
+          "text": "The concert sells out. Mira gives an unforgettable performance and never makes the difficult visit. The crowd’s love feels enormous until she reaches her empty room. A problem postponed has learned to wait.",
+          "flag": "spectacle",
+          "score": 3,
+          "trust": 0,
+          "harm": 1,
+          "coins": 4
+        },
+        "advice": {
+          "title": "A little room to choose",
+          "text": "You help her cross out the sentence that begins “but you must understand.” She carries the remaining apology herself. There is no charm to make forgiveness arrive on time.",
+          "flag": "choice",
+          "score": 3,
+          "trust": 1,
+          "harm": 0,
+          "coins": 2
+        }
+      },
+      "returns": [
+        {
+          "flag": "mira_1",
+          "value": "fire",
+          "text": "Her accompanist’s name has vanished from the programme. “You gave me the nerve to speak,” Mira says. “I wish I had known when to stop.”"
+        },
+        {
+          "flag": "mira_1",
+          "value": "quiet",
+          "text": "“I heard a recording,” she says. “It was beautiful. I cannot remember caring about a single note.”"
+        },
+        {
+          "flag": "mira_1",
+          "value": "gentle",
+          "text": "Mira brings back the ticket you kept. “I sang,” she says, smiling. “Now I need to learn how to hear somebody else.”"
+        }
+      ],
+      "hint": "An apology needs room for an answer, not another burst of brilliance.",
+      "fallback": {
+        "title": "A wish left partly unanswered",
+        "text": "The item works exactly as its ingredients promise. But its gifts do not quite answer this request. Your customer leaves with a changed feeling and an unsolved problem. You write the mismatch in the ledger, so that next time you can ask a better question.",
+        "flag": "mismatch",
+        "score": 1,
+        "trust": 0,
+        "harm": 0,
+        "coins": 2
+      }
+    },
+    {
+      "chapter": 2,
+      "customer": "elias",
+      "title": "The Empty Anniversary",
+      "flag": "elias_2",
+      "intro": "Elias brings two cups, then seems embarrassed by the second.\n\n“Her sister has invited me to dinner on the anniversary. I do not know whether remembering together will help or hurt more.”",
+      "questions": [
+        {
+          "ask": "“What would you ask her sister?”",
+          "answer": "“Whether she remembers the terrible songs my wife invented while cooking. I never knew if they were real songs.”"
+        },
+        {
+          "ask": "“Does dinner have to be easy?”",
+          "answer": "He turns one cup between his hands. “Perhaps it only has to be possible.”"
+        }
+      ],
+      "outcomes": {
+        "thread": {
+          "title": "Two people remember differently",
+          "text": "At dinner, her sister sings a terrible kitchen song. Elias remembers another verse. They cry over an argument neither knew the other had witnessed. The grief remains, but it no longer has to fill one house alone.",
+          "flag": "share",
+          "score": 4,
+          "trust": 2,
+          "harm": 0,
+          "coins": 4
+        },
+        "quietmemory": {
+          "title": "A place set for a stranger",
+          "text": "Dinner is peaceful. Too peaceful. When her sister tells a favourite story, Elias smiles politely, unable to find himself inside it. The table has lost a person a second time.",
+          "flag": "empty",
+          "score": 2,
+          "trust": -1,
+          "harm": 1,
+          "coins": 4
+        },
+        "unspooling": {
+          "title": "An anniversary without morning",
+          "text": "Every detail returns. He stays in the workshop, trying to recreate one ordinary day exactly. The kettle boils dry. At dawn, the second cup is still untouched.",
+          "flag": "relive",
+          "score": 2,
+          "trust": 0,
+          "harm": 1,
+          "coins": 4
+        },
+        "advice": {
+          "title": "A little room to choose",
+          "text": "You wrap the second cup so that it will survive the journey. He takes it to dinner. When the memories are too much, they agree they can talk about something else for a while.",
+          "flag": "choice",
+          "score": 3,
+          "trust": 1,
+          "harm": 0,
+          "coins": 2
+        }
+      },
+      "returns": [
+        {
+          "flag": "elias_1",
+          "value": "erase",
+          "text": "“I can remember her face in photographs,” he says. “I cannot remember what it felt like when she looked at me.”"
+        },
+        {
+          "flag": "elias_1",
+          "value": "remember",
+          "text": "The watch has begun to tick again. “It stops some days,” he says. “So do I. We both seem able to begin again.”"
+        },
+        {
+          "flag": "elias_1",
+          "value": "cling",
+          "text": "There is ink on his cuffs and no sign that he has slept. “The workshop felt right for one night. I keep trying to get back there.”"
+        }
+      ],
+      "hint": "He is asking whether grief can be shared without being erased.",
+      "fallback": {
+        "title": "A wish left partly unanswered",
+        "text": "The item works exactly as its ingredients promise. But its gifts do not quite answer this request. Your customer leaves with a changed feeling and an unsolved problem. You write the mismatch in the ledger, so that next time you can ask a better question.",
+        "flag": "mismatch",
+        "score": 1,
+        "trust": 0,
+        "harm": 0,
+        "coins": 2
+      }
+    },
+    {
+      "chapter": 2,
+      "customer": "sable",
+      "title": "The Letter She Carried",
+      "flag": "sable_2",
+      "intro": "Sable brings an envelope addressed to the abandoned house beside the canal.\n\n“I have delivered three letters there this week. Today a lamp was burning. Someone is living inside, and the city intends to demolish it. I need to decide what I can actually do.”",
+      "questions": [
+        {
+          "ask": "“What does the person inside want?”",
+          "answer": "“I have not asked. I have been deciding whether to rescue them before learning what they need.”"
+        },
+        {
+          "ask": "“Who else could help?”",
+          "answer": "“The tenants’ office. A neighbour. Other couriers.” She looks almost offended by the obviousness of it. “I could ask.”"
+        }
+      ],
+      "outcomes": {
+        "openletter": {
+          "title": "A door opens from the inside",
+          "text": "Sable knocks and listens. The resident wants time to collect their mother’s belongings, not a hero. With permission, Sable contacts the tenants’ office. A plan takes shape around the person who must live with it.",
+          "flag": "listen",
+          "score": 4,
+          "trust": 2,
+          "harm": 0,
+          "coins": 4
+        },
+        "sharedflame": {
+          "title": "One courier becomes the whole city",
+          "text": "Sable delivers every letter, finds a room, packs the belongings and works through the night. The resident is safe. Two days later she collapses from exhaustion. Good intentions have not made her inexhaustible.",
+          "flag": "carry",
+          "score": 3,
+          "trust": 0,
+          "harm": 1,
+          "coins": 4
+        },
+        "stillwater": {
+          "title": "The official route",
+          "text": "She delivers the notice correctly and walks on. The next morning, the lamp is dark. Nothing in her paperwork explains what happened to the person who lived there.",
+          "flag": "withdraw",
+          "score": 2,
+          "trust": -1,
+          "harm": 1,
+          "coins": 4
+        },
+        "advice": {
+          "title": "A little room to choose",
+          "text": "You lend her paper for a list of people who can help. She starts with the resident’s name. The next morning, several neighbours stand beside the canal. No one person has to become the whole solution.",
+          "flag": "choice",
+          "score": 3,
+          "trust": 1,
+          "harm": 0,
+          "coins": 2
+        }
+      },
+      "returns": [
+        {
+          "flag": "sable_1",
+          "value": "distance",
+          "text": "The satchel is neatly sorted. “Your draught helped,” she says. “Yesterday I walked past a door I should have knocked on. That helped too, until it did not.”"
+        },
+        {
+          "flag": "sable_1",
+          "value": "truth",
+          "text": "A complaint has been filed about the sorting-room speech. Sable accepts it. “The family should have been allowed to tell their own story.”"
+        },
+        {
+          "flag": "sable_1",
+          "value": "notice",
+          "text": "Her notebook is full of names now. “Remembering people was the right beginning. I need to learn where my responsibility ends.”"
+        }
+      ],
+      "hint": "Start with the resident’s wishes. Help can be a shared task.",
+      "fallback": {
+        "title": "A wish left partly unanswered",
+        "text": "The item works exactly as its ingredients promise. But its gifts do not quite answer this request. Your customer leaves with a changed feeling and an unsolved problem. You write the mismatch in the ledger, so that next time you can ask a better question.",
+        "flag": "mismatch",
+        "score": 1,
+        "trust": 0,
+        "harm": 0,
+        "coins": 2
+      }
+    },
+    {
+      "chapter": 3,
+      "customer": "mira",
+      "title": "A Voice of Her Own",
+      "flag": "mira_3",
+      "intro": "Mira lays a contract beside her old song sheet. A patron will fund a tour if she sings only his songs.\n\n“I could be safe for years. I could be famous. I could stop asking whether what I make is worth hearing. Tell me what kind of courage I should buy.”",
+      "questions": [
+        {
+          "ask": "“Which song would you choose tonight?”",
+          "answer": "“Mine.” She says it before she can hide behind a joke."
+        },
+        {
+          "ask": "“What would you keep, even on a smaller stage?”",
+          "answer": "“A friend who can tell me when a song is bad. A room where I do not have to apologise for being its author.”"
+        }
+      ],
+      "outcomes": {
+        "hearth": {
+          "title": "A smaller stage with an open door",
+          "text": "Mira asks her friends to help negotiate the contract. She keeps her songs and accepts a shorter tour. The courage is real, but she learns to say no before caring becomes another kind of obedience.",
+          "flag": "own",
+          "score": 4,
+          "trust": 2,
+          "harm": 0,
+          "coins": 4
+        },
+        "truthfire": {
+          "title": "A voice that cannot lower itself",
+          "text": "She tears up the contract in front of the patron and tells everyone exactly what she thinks. Her songs remain hers. So does the loneliness of refusing every compromise before hearing it.",
+          "flag": "unfiltered",
+          "score": 3,
+          "trust": 0,
+          "harm": 1,
+          "coins": 4
+        },
+        "nightlight": {
+          "title": "The beautiful mask",
+          "text": "Mira signs. She sings every night with a calm, tireless smile. Her own songs wait in a drawer. Some evenings, when the syrup wears off, she cannot bear to open it.",
+          "flag": "mask",
+          "score": 2,
+          "trust": -1,
+          "harm": 1,
+          "coins": 4
+        },
+        "advice": {
+          "title": "A little room to choose",
+          "text": "You put the song sheet on top of the contract. She reads both. When she leaves, she asks the patron for time and asks a friend for advice. The decision is slower and entirely her own.",
+          "flag": "choice",
+          "score": 3,
+          "trust": 1,
+          "harm": 0,
+          "coins": 2
+        }
+      },
+      "returns": [
+        {
+          "flag": "mira_2",
+          "value": "spectacle",
+          "text": "The posters are larger now. Her friend’s handwriting is still absent from every programme."
+        },
+        {
+          "flag": "mira_2",
+          "value": "confession",
+          "text": "There is a new note in the margin of her song. Two different hands have worked on it."
+        },
+        {
+          "flag": "mira_2",
+          "value": "care",
+          "text": "Her friend waits outside under one umbrella. They have learned to let some conversations take more than one night."
+        }
+      ],
+      "hint": "She needs room to make her own choice, not certainty that every choice will be painless.",
+      "fallback": {
+        "title": "A wish left partly unanswered",
+        "text": "The item works exactly as its ingredients promise. But its gifts do not quite answer this request. Your customer leaves with a changed feeling and an unsolved problem. You write the mismatch in the ledger, so that next time you can ask a better question.",
+        "flag": "mismatch",
+        "score": 1,
+        "trust": 0,
+        "harm": 0,
+        "coins": 2
+      }
+    },
+    {
+      "chapter": 3,
+      "customer": "elias",
+      "title": "The Hour He Keeps",
+      "flag": "elias_3",
+      "intro": "The watch is repaired. Elias has been offered work in another town.\n\n“If I leave this workshop, does it mean I have finished loving her? If I stay, will I ever let another hour happen?”",
+      "questions": [
+        {
+          "ask": "“What did she want for your workshop?”",
+          "answer": "“Windows that opened. She said I was repairing time in a room without weather.”"
+        },
+        {
+          "ask": "“What belongs to you now?”",
+          "answer": "He holds the ticking watch against his palm. “The next hour. I keep forgetting that I am allowed to decide what happens in it.”"
+        }
+      ],
+      "outcomes": {
+        "thread": {
+          "title": "The hour travels with him",
+          "text": "Elias carries the watch to a new workshop with windows that open. He tells new friends about his wife without turning each story into a farewell. Memory travels; it does not have to become a locked room.",
+          "flag": "keep",
+          "score": 4,
+          "trust": 2,
+          "harm": 0,
+          "coins": 4
+        },
+        "harbor": {
+          "title": "A room with weather in it",
+          "text": "He stays for now and opens the workshop to a young apprentice. Caring for another person gives the days shape. He also writes down one day each week that belongs only to him.",
+          "flag": "release",
+          "score": 4,
+          "trust": 2,
+          "harm": 0,
+          "coins": 4
+        },
+        "quietmemory": {
+          "title": "A fresh start without a witness",
+          "text": "He leaves, feeling wonderfully light. The watch becomes an attractive object whose scratches mean nothing. His new life begins with a silence he can no longer name.",
+          "flag": "forget",
+          "score": 2,
+          "trust": -1,
+          "harm": 1,
+          "coins": 4
+        },
+        "advice": {
+          "title": "A little room to choose",
+          "text": "You ask him what he wants to do on the first morning. “Open the windows,” he answers. He will decide which town those windows belong to. Before leaving, he repairs the shop’s bell.",
+          "flag": "choice",
+          "score": 3,
+          "trust": 1,
+          "harm": 0,
+          "coins": 2
+        }
+      },
+      "returns": [
+        {
+          "flag": "elias_2",
+          "value": "share",
+          "text": "He brings a jar of jam from his sister-in-law. “The songs were all invented,” he tells you, smiling."
+        },
+        {
+          "flag": "elias_2",
+          "value": "empty",
+          "text": "“Her sister cried at dinner. I knew I should understand why. I need to decide whether to spend the rest of my life letting things fade.”"
+        },
+        {
+          "flag": "elias_2",
+          "value": "relive",
+          "text": "The watch is repaired, but the skin beneath his eyes is dark. “There is no way to rebuild a day exactly, is there?”"
+        }
+      ],
+      "hint": "Keeping love and allowing a future do not have to be opposites.",
+      "fallback": {
+        "title": "A wish left partly unanswered",
+        "text": "The item works exactly as its ingredients promise. But its gifts do not quite answer this request. Your customer leaves with a changed feeling and an unsolved problem. You write the mismatch in the ledger, so that next time you can ask a better question.",
+        "flag": "mismatch",
+        "score": 1,
+        "trust": 0,
+        "harm": 0,
+        "coins": 2
+      }
+    },
+    {
+      "chapter": 3,
+      "customer": "sable",
+      "title": "A Door Left Open",
+      "flag": "sable_3",
+      "intro": "The courier’s final envelope is addressed to this shop, in your aunt’s handwriting.\n\n“Sable,” the letter begins, “if my successor ever learns to ask what a person wishes to keep, give them the key beneath the sorting desk.”\n\nSable sets a brass key on the counter. “The neighbours want to open a letter room. Somewhere people can read difficult news with company. I cannot run it alone.”",
+      "questions": [
+        {
+          "ask": "“What help would you accept?”",
+          "answer": "“A rota. A door that closes at night. Someone else making the tea.” Her smile is small and almost disbelieving."
+        },
+        {
+          "ask": "“What do you think my aunt meant?”",
+          "answer": "“You can change a feeling very quickly in this room. It takes longer to ask whether you should. I think she wanted the city to have more places where people could take their time.”"
+        }
+      ],
+      "outcomes": {
+        "openletter": {
+          "title": "A room that belongs to everyone",
+          "text": "Sable asks the neighbours to share the work and explains exactly what the room can and cannot promise. People begin to bring letters, and eventually books and soup. The key stays near the door, where anyone on the rota can find it.",
+          "flag": "connect",
+          "score": 4,
+          "trust": 2,
+          "harm": 0,
+          "coins": 4
+        },
+        "sharedflame": {
+          "title": "The light that never goes out",
+          "text": "Sable opens every day and answers every knock herself. The room becomes beloved. Its founder grows steadily quieter. The city has built a shelter around one person’s exhaustion.",
+          "flag": "sacrifice",
+          "score": 3,
+          "trust": 0,
+          "harm": 1,
+          "coins": 4
+        },
+        "bravecup": {
+          "title": "The courage to leave a key",
+          "text": "She finds two neighbours willing to begin, gives them the key, and takes a week away. The room is imperfect when she returns. It exists without needing every part of her.",
+          "flag": "leave",
+          "score": 4,
+          "trust": 2,
+          "harm": 0,
+          "coins": 4
+        },
+        "advice": {
+          "title": "A little room to choose",
+          "text": "You bring an ordinary kettle and offer one evening each week. Others choose their own evenings. Sable writes the opening hours on a piece of paper. For the first time, she writes closing hours too.",
+          "flag": "choice",
+          "score": 3,
+          "trust": 1,
+          "harm": 0,
+          "coins": 2
+        }
+      },
+      "returns": [
+        {
+          "flag": "sable_2",
+          "value": "listen",
+          "text": "Someone has sewn a little canal-house patch onto her bag. “They chose the new room themselves,” she says. “I only helped carry the boxes.”"
+        },
+        {
+          "flag": "sable_2",
+          "value": "carry",
+          "text": "Her wrist is wrapped. She has come straight from a physician. “I am going to have to learn to ask before I break something else.”"
+        },
+        {
+          "flag": "sable_2",
+          "value": "withdraw",
+          "text": "“I went back,” she says. “The house was empty. The neighbour told me where they went. I can still knock on the next door.”"
+        }
+      ],
+      "hint": "The lasting gift is shared responsibility, with room for everyone’s limits.",
+      "fallback": {
+        "title": "A wish left partly unanswered",
+        "text": "The item works exactly as its ingredients promise. But its gifts do not quite answer this request. Your customer leaves with a changed feeling and an unsolved problem. You write the mismatch in the ledger, so that next time you can ask a better question.",
+        "flag": "mismatch",
+        "score": 1,
+        "trust": 0,
+        "harm": 0,
+        "coins": 2
+      }
+    }
+  ],
+  "endings": {
+    "open_doors": {
+      "title": "A Shop With Open Doors",
+      "text": "The city does not become painless. People still grieve, quarrel and begin again. But they return to your shop with names instead of only requests.\n\nYou have learned to offer a gift without pretending it has no cost. Some nights the cauldron stays cold while ordinary tea is made. Liora’s ledger closes easily. There is room beside it for another book."
+    },
+    "gilded_cage": {
+      "title": "The Gilded Cage",
+      "text": "Your bottles are famous. Customers know that a painful feeling can become quiet here. They return whenever the quiet wears thin.\n\nThe ledger grows heavier with things they have lost: a friendship, a laugh, the strength to stop. On the last page you find a question in your own handwriting. Have I been helping them leave, or teaching them how to stay?\n\nThe door is still yours to open differently."
+    },
+    "unfinished_ledger": {
+      "title": "An Unfinished Ledger",
+      "text": "Some gifts helped. Some cost more than you understood. The city keeps moving around your small, uncertain shop.\n\nYou write the failures beside the successes. You leave enough space for the people who will come back, and for the questions you have not yet learned to ask.\n\nThe ledger is unfinished. So, fortunately, are you."
+    }
+  }
+}

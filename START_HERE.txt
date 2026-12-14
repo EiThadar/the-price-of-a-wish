@@ -1,0 +1,40 @@
+THE PRICE OF A WISH
+Fourmula — First playable campaign v0.1
+
+OPEN ON YOUR LAPTOP
+
+1. Download the standard edition of Godot 4 (not the .NET edition).
+   This project was tested with Godot 4.7.2.
+2. Extract this whole ZIP. Keep the folders together.
+3. Open Godot's Project Manager and select Import.
+4. Browse to ThePriceOfAWish/project.godot and open it.
+5. Select Import & Edit. Allow the artwork, fonts and sound to import.
+6. Press F5, or click the Play triangle at the top right.
+7. Choose Begin a new story, read Liora's letter, then close the letter.
+
+No programming, API keys, accounts, paid services or asset downloads are
+needed to run this campaign after Godot is installed.
+
+FIRST CUSTOMER
+
+Read Mira's wish. Ask either question. Use the ingredient notes and recipe
+book. Select two different jars, then Brew and Deliver. You can also offer
+a conversation instead of brewing. Read the outcome and Continue.
+
+Use the mouse wheel to read longer dialogue. Click dialogue or press
+Enter to reveal the whole passage immediately. Escape closes a book or
+returns to the menu. Progress saves automatically. Continue restores it.
+
+WHAT IS INCLUDED
+
+Three story chapters, nine visits, three returning customers, six
+ingredients, fifteen recipes, a consequence journal, three endings,
+three coin-funded shop improvements, original ambience and sound effects,
+music controls, saving/loading, and the complete editable source project.
+
+This is the first complete playable campaign, not a final polished release.
+It runs through Godot. A separate Windows executable has not been bundled.
+README.md explains the source files, exporting, tests and next improvements.
+
+IMPORTANT: edit copies of files and keep backups of your project.
+Save progress is stored separately in Godot's user data folder, not here.
